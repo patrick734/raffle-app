@@ -11,13 +11,13 @@ export const SITE = {
 
   /** On-chain addresses on Elysium mainnet (chain 99901). Empty = not deployed yet. */
   addresses: {
-    raffle: "" as `0x${string}` | "",
-    feeVault: "" as `0x${string}` | "",
+    raffle: "0xF34c4ad7F1ceB02250C50098067410964Fa1C152" as `0x${string}` | "",
+    feeVault: "0x1967d18bAA0a708E85BC92da11D6B0821F5F98f5" as `0x${string}` | "",
     /** The $RAFL token, once launched on Montra. */
     token: "" as `0x${string}` | "",
   },
   /** Block Raffle was deployed at. */
-  deployBlock: 0,
+  deployBlock: 16207276,
 
   /** ElyNames on Elysium, for showing names next to wallets. */
   elyNames: {

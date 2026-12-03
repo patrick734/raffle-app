@@ -1,0 +1,10 @@
+{
+  "chainId": 99901,
+  "deployBlock": 16207276,
+  "owner": "0x222Dd8c84A5f284D3De3B28Ceee0bfA730d4a8F3",
+  "treasury": "0x222Dd8c84A5f284D3De3B28Ceee0bfA730d4a8F3",
+  "RaffleFeeVault": "0x1967d18bAA0a708E85BC92da11D6B0821F5F98f5",
+  "Raffle": "0xF34c4ad7F1ceB02250C50098067410964Fa1C152",
+  "feeBps": 200,
+  "creatorShareBps": 5000
+}
