@@ -14,7 +14,7 @@ export const SITE = {
     raffle: "0xF34c4ad7F1ceB02250C50098067410964Fa1C152" as `0x${string}` | "",
     feeVault: "0x1967d18bAA0a708E85BC92da11D6B0821F5F98f5" as `0x${string}` | "",
     /** The $RAFL token, once launched on Montra. */
-    token: "" as `0x${string}` | "",
+    token: "0xb38b8329e617f2ae0108CeFf77418c54D31420D2" as `0x${string}` | "",
   },
   /** Block Raffle was deployed at. */
   deployBlock: 16207276,
